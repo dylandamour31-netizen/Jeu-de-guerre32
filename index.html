@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>War Tycoon Mobile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="header">
+        <div class="stat">🪙 Or: <span id="or-count">500</span></div>
+        <div class="stat">💎 Diamants: <span id="diamant-count">10</span></div>
+        <button class="buy-btn" onclick="ouvrirBoutique()">+</button>
+    </div>
+
+    <div id="game-map">
+        <div class="building" id="hq">
+            <p>COMMANDEMENT</p>
+            <span class="lvl">Niv. 1</span>
+            <button onclick="ameliorer('hq')">Améliorer (200 Or)</button>
+        </div>
+
+        <div class="building" id="mine">
+            <p>MINE D'OR</p>
+            <span class="lvl">Niv. 1</span>
+            <button onclick="ameliorer('mine')">Améliorer (150 Or)</button>
+        </div>
+    </div>
+
+    <div id="shop-modal" class="hidden">
+        <div class="shop-content">
+            <h2>BOUTIQUE PREMIUM</h2>
+            <button onclick="acheterPack(4.99)">Pack 500 💎 (4.99€)</button>
+            <button onclick="fermerBoutique()">Fermer</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
